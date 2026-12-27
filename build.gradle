@@ -1,17 +1,17 @@
 plugins {
-    id 'com.android.application'
-    id 'org.jetbrains.kotlin.android'
+    id 'com.android.application' version '8.2.2' apply true
+    id 'org.jetbrains.kotlin.android' version '1.9.22' apply true
 }
 
 android {
-    namespace 'com.ultron.phone'
+    namespace 'com.ayra.ai'
     compileSdk 34
 
     defaultConfig {
-        applicationId "com.ultron.phone"
-        minSdk 26
+        applicationId "com.ayra.ai"
+        minSdk 24
         targetSdk 34
-        versionCode 24
+        versionCode 1
         versionName "2.4"
     }
 
@@ -25,8 +25,17 @@ android {
         sourceCompatibility JavaVersion.VERSION_17
         targetCompatibility JavaVersion.VERSION_17
     }
+
     kotlinOptions {
         jvmTarget = '17'
+    }
+
+    sourceSets {
+        main {
+            manifest.srcFile 'AndroidManifest.xml'
+            java.srcDirs = ['.']
+            res.srcDirs = ['res']
+        }
     }
 }
 
