@@ -30,14 +30,7 @@ android {
         jvmTarget = '17'
     }
 
-    sourceSets {
-        main {
-            manifest.srcFile 'AndroidManifest.xml'
-            java.srcDirs = ['.']
-            res.srcDirs = ['.']
-        }
-    }
-}
+    
 
 dependencies {
     implementation 'androidx.core:core-ktx:1.12.0'
